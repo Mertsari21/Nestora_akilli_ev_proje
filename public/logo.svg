@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Nestora Logo">
+  <!-- Wi-Fi sinyalleri (Turkuaz #009689) -->
+  <path
+    d="M32 34C49.5 18.5 78.5 18.5 96 34"
+    stroke="#009689"
+    stroke-width="7.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M44 46C55.2 36.2 72.8 36.2 84 46"
+    stroke="#009689"
+    stroke-width="7.5"
+    stroke-linecap="round"
+  />
+  <circle cx="64" cy="56" r="4.5" fill="#009689" />
+
+  <!-- Ev gövdesi ve çatı (Turkuaz #009689) -->
+  <path
+    d="M22 76L64 46L106 76"
+    stroke="#009689"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M84 58V48H95V66"
+    stroke="#009689"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M34 73V102C34 105.314 36.6863 108 40 108H92C95.3137 108 98 105.314 98 102V73"
+    stroke="#009689"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- 4 bölmeli sıcak sarı pencere (Amber #F59E0B) -->
+  <rect x="52" y="72" width="10" height="10" rx="2.5" fill="#F59E0B" />
+  <rect x="66" y="72" width="10" height="10" rx="2.5" fill="#F59E0B" />
+  <rect x="52" y="86" width="10" height="10" rx="2.5" fill="#F59E0B" />
+  <rect x="66" y="86" width="10" height="10" rx="2.5" fill="#F59E0B" />
+
+  <!-- Ekolojik yaprak detayı (Yeşil #6BBF59) -->
+  <path
+    d="M18 110C18 92 28 79 44 76C43 93 34 106 18 110Z"
+    fill="#6BBF59"
+  />
+  <path
+    d="M18 110C26 101 33 92 40 81"
+    stroke="#009689"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+</svg>
