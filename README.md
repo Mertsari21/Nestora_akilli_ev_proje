@@ -12,14 +12,6 @@ Nestora; evdeki akıllı cihazları tek merkezden kontrol etmenizi, anlık güç
 - **Akıllı Tasarruf Modu**: Boşta cihazları otomatik kapatıp klimayı 24°C optimum değere ayarlayarak tahmini aylık tasarruf (₺, kWh, kg CO₂) hesaplama.
 - **Koyu / Açık Tema & Erişilebilirlik**: `localStorage` destekli tema kalıcılığı, klavye navigasyonu ve `prefers-reduced-motion` uyumu.
 
-## Geliştirme ve Test Komutları
 
-```bash
-npm install
-npm run dev         # Geliştirme sunucusu (http://localhost:3000)
-npm run typecheck   # TypeScript tip kontrolü (tsc --noEmit)
-npm test            # Vitest & React Testing Library testleri
-npm run build       # Üretim derlemesi (vite build)
-```
 
-> **Not**: Tüm cihazlar ve fatura hesaplamaları simülasyon verileriyle çalışır; harici API anahtarı gerektirmez.
+
